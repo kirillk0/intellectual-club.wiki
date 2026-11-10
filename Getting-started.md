@@ -273,7 +273,7 @@ The desktop launcher is a small supervisor for the same web application and a bu
 
 ### Download and launch
 
-Open [GitHub Releases](https://github.com/kirillk0/intellectual-club/releases) and choose the newest release **for your operating system**. The repository publishes macOS and Windows releases separately, so the single “Latest” badge is not a reliable cross-platform download selector.
+Open [GitHub Releases](https://github.com/kirillk0/intellectual-club/releases) and take the newest release. Each release contains the downloads for both macOS and Windows; choose the file **for your operating system**.
 
 | Platform | Download | Start |
 | --- | --- | --- |
